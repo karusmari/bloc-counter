@@ -2,14 +2,14 @@
 
 This is a Flutter application that implements a simple counter using the **BLoC (Business Logic Component)** pattern. This project serves as a clean reference implementation for the company's standardized state management approach.
 
-## 🚀 Learning Objectives
+## Learning Objectives
 The goal of this project is to demonstrate:
 * **Separation of Concerns**: Keeping business logic entirely separate from the UI.
 * **Event-Driven Architecture**: Using Streams and Sinks to handle data flow.
 * **Reactive UI**: Efficiently rebuilding the UI using `BlocBuilder` and `BlocProvider`.
 * **Traceability**: Monitoring app behavior globally using `BlocObserver`.
 
-## 🏗️ Project Structure
+## Project Structure
 The app follows a strict directory layout to ensure scalability:
 
 ```text
